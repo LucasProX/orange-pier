@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#70e0ee">
+<title>捣蛋公约 · 橘子港｜四人派对游戏官方网站</title>
+<meta name="description" content="四只毛绒动物，每人选一条公约，全场一起遵守。来橘子港，和朋友在七座场地上抢宝箱、争王冠。Windows 邀请制内测。">
+<link rel="icon" href="./media/favicon.png" type="image/png">
+<link rel="preload" href="./media/yuan.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="./site.css">
+<script src="./pier.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#rules">跳到游戏介绍</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5.3-5.1L12 15l5.3-5.1M3 15v4q0 2 2 2h14q2 0 2-2v-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M5.6 4q0-2.8 2.5-1.3l13 7.8q2.3 1.5 0 3l-13 7.8Q5.6 23 5.6 20Z" fill="currentColor"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M8 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="paw" viewBox="0 0 44 40"><g fill="currentColor"><path d="M21 16c-7-1-7 6-13 10-7 7-1 15 6 12 7-3 9-3 16 0 7 3 13-5 6-12-6-4-7-11-15-10Z"/><ellipse rx="4.6" ry="6.8" cx="15" cy="7" transform="rotate(-14 15 7)"/><ellipse rx="4.6" ry="6.8" cx="28" cy="7" transform="rotate(14 28 7)"/><ellipse rx="4.4" ry="6.3" cx="6" cy="17" transform="rotate(-30 6 17)"/><ellipse rx="4.4" ry="6.3" cx="38" cy="17" transform="rotate(30 38 17)"/></g></symbol>
+ <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M1 4l9-1.3v8.5H1zm10.6-1.5L23 1v10.2H11.6zM1 12.8h9v8.5L1 20zm10.6 0H23V23l-11.4-1.5z"/></symbol>
+ <symbol id="spark" viewBox="0 0 32 44"><path fill="currentColor" d="M16 0C18 17 20 20 32 22 20 24 18 27 16 44 14 27 12 24 0 22 12 20 14 17 16 0"/></symbol>
+ <symbol id="flags" overflow="visible" viewBox="0 0 370 180"><g stroke="#6e4b41" stroke-width="3" stroke-linejoin="round"><path fill="none" d="M-8 14Q87 201 367 0Q458 -61 490 -160"/><g stroke-width="1.5"><path fill="#ffe463" d="m18 51 43 35-48 27Z"/><path fill="#ef4943" d="m68 88 49 11-38 49Z"/><path fill="#fffcda" d="m127 99 50-4-19 55Z"/><path fill="#32babb" d="m187 92 44-13-8 53Z"/><path fill="#ffb534" d="m241 75 42-19 2 51Z"/><path fill="#ff624b" d="m293 50 39-23 3 45Z"/></g><g stroke-width="4" stroke="#fff2d6" fill="none"><path d="m26 65 19 16m35 19 21 5m102-4 15-5m37-17 17-8m35-18 13-8"/></g></g></symbol>
+ <symbol id="cloud" viewBox="0 0 500 140"><path fill="currentColor" d="M0 117C9 74 64 73 80 90 75 32 148 0 189 49 229-22 333-12 334 60 363 25 418 63 400 94 474 47 505 110 500 113Q287 151 0 117"/></symbol>
+ <symbol id="edge" viewBox="0 0 1440 100" preserveAspectRatio="none"><path fill="currentColor" d="M0 34C310-57 512 128 886 47S1290 11 1440 40V100H0Z"/></symbol>
+</svg>
+<header id="top" class="hero">
+ <div class="skies" aria-hidden="true">
+  <svg class="cloud c1"><use href="#cloud"/></svg><svg class="cloud c2"><use href="#cloud"/></svg>
+  <svg class="cloud c3"><use href="#cloud"/></svg><svg class="cloud c4"><use href="#cloud"/></svg>
+  <svg class="flags l"><use href="#flags"/></svg><svg class="flags r"><use href="#flags"/></svg>
+  <svg class="birds" viewBox="0 0 164 70"><path d="M4 42Q28 38 42 53Q47 31 76 25M79 9Q98 10 104 23Q116 11 136 16M111 46Q124 41 131 51Q137 38 151 42" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" stroke-width="6" fill="none"/></svg>
+ </div>
+ <nav aria-label="主导航">
+  <a class="stamp" href="#top"><img src="./media/gull.webp" alt="" width="58" height="58"><span>橘子港<small>ORANGE PIER</small></span></a>
+  <div class="menu"><a href="#rules">公约玩法</a><a href="#cast">捣蛋小队</a><a href="#worlds">场地巡游</a></div>
+  <a class="join" href="#invite">内测指南<svg><use href="#arrow"/></svg></a>
+ </nav>
+ <div class="topline">
+  <h1><img class="logo" src="./media/title.webp" width="1152" height="510" alt="捣蛋公约 · 橘子港" fetchpriority="high"></h1>
+  <p>一人定一条，全场都得听！</p>
+ </div>
+ <div class="deck">
+  <picture><source media="(max-width:680px)" srcset="./media/summer.webp"><img src="./media/crew.webp" width="3012" height="972" alt="锤锤、烤栗、雪团和星豆在船上追着一封盖有爪印的信" fetchpriority="high"></picture>
+  <div class="sparkles" aria-hidden="true"></div>
+ </div>
+ <div class="horizon">
+  <svg aria-hidden="true" class="edge"><use href="#edge"/></svg>
+  <div class="ctas">
+    <a href="./OrangePier.exe" class="cta" download="OrangePier.exe"><svg><use href="#windows"/></svg><span>下载启动器<small>Windows x64</small></span><svg class="download"><use href="#down"/></svg></a>
+    <button class="film" type="button" data-film><i><svg><use href="#play"/></svg></i><span>观看预告<small>01:06</small></span></button>
+  </div>
+  <p class="notice">邀请制内测 <b>·</b> 仅在启动器内输入邀请码</p>
+ </div>
+</header>
+<main>
+<section class="rules" id="rules">
+ <div class="wrap rulelayout">
+  <div class="intro">
+   <span class="kicker">玩法速递</span>
+   <h2>谁选的公约？<br><em>怎么连我也坑！</em></h2>
+   <p>每轮落地，四位玩家各从三张牌里偷偷挑一张。牌一亮，全场都得照做。148 张公约里，连冠军花落谁家都能改。</p>
+   <p class="prompt"><svg><use href="#paw"/></svg>试着挑张牌，看看会出什么事</p>
+  </div>
+  <div class="drawing">
+   <div class="hand" role="group" aria-label="三选一公约体验">
+    <button type="button" aria-pressed="false" aria-label="开箱大逃亡"><span></span></button>
+    <button type="button" aria-pressed="true" aria-label="头重脚轻"><span></span></button>
+    <button type="button" aria-pressed="false" aria-label="忍不住了"><span></span></button>
+   </div>
+   <div class="reveal" aria-live="polite"><strong>头重脚轻</strong><p>四个人的脑袋突然变大。快看，谁还挤得过那扇门？</p></div>
+  </div>
+ </div>
+ <svg aria-hidden="true" class="edge"><use href="#edge"/></svg>
+</section>
+<section class="cast" id="cast">
+ <div class="wrap">
+  <span class="kicker">捣蛋小队</span>
+  <h2>今天，<em>谁先动手？</em></h2>
+  <div class="crew">
+   <figure><img src="./media/portrait-3.webp" loading="lazy" alt="戴着红拳套的锤锤" width="440" height="330"><figcaption><strong>锤锤</strong>一拳砸地，给队友送行。</figcaption></figure>
+   <figure><img src="./media/portrait-1.webp" loading="lazy" alt="系着绿围巾的烤栗" width="440" height="330"><figcaption><strong>烤栗</strong>鼓脸喷火，自己先后退。</figcaption></figure>
+   <figure><img src="./media/portrait-0.webp" loading="lazy" alt="戴着黄耳机的雪团" width="440" height="330"><figcaption><strong>雪团</strong>打个喷嚏，冻住追兵。</figcaption></figure>
+   <figure><img src="./media/portrait-2.webp" loading="lazy" alt="戴着月亮徽章的星豆" width="440" height="330"><figcaption><strong>星豆</strong>按下遥控器，重力反转。</figcaption></figure>
+  </div>
+  <p class="count">四人开局，空位由电脑补齐。<br class="mobile">支持单人、本地同屏和在线派对。</p>
+ </div>
+</section>
+<section class="worlds" id="worlds">
+ <svg aria-hidden="true" class="edge crest"><use href="#edge"/></svg>
+ <div class="wrap">
+  <div class="worldhead">
+   <div><span class="kicker">场地巡游</span><h2>三轮派对，<em>七座场地</em></h2></div>
+   <p>夺宝、对抗、抢王冠，出场顺序随机。<br>最后一轮的冠军能拿八分，别急着认输。</p>
+  </div>
+  <div class="explore">
+   <div class="panorama" role="region" aria-label="场地实景">
+    <div class="photo"><img id="scene" src="./media/place-0.webp" width="1600" height="900" alt="海盗双舰全景" loading="lazy">
+    <div class="switch" role="group" aria-label="画面内容"><button type="button" aria-pressed="true">场地全景</button><button type="button" aria-pressed="false">对局实拍</button></div>
+    <span class="index">01 / 07</span>
+    </div>
+    <button class="prev" type="button" aria-label="上一座场地"><svg><use href="#arrow"/></svg></button>
+    <button class="next" type="button" aria-label="下一座场地"><svg><use href="#arrow"/></svg></button>
+   </div>
+   <article aria-live="polite"><small>捣蛋夺宝</small><h3>海盗双舰</h3><p>顺着滑索登上敌船，拉上朋友一起推炮。浪头打过来之前，记得先抢根桅杆抱住。</p></article>
+  </div>
+  <div class="route" role="group" aria-label="选择场地"></div>
+ </div>
+ <svg aria-hidden="true" class="edge"><use href="#edge"/></svg>
+</section>
+<section class="invite" id="invite">
+ <div class="wrap">
+  <div class="ticket">
+   <div><span class="kicker">橘子港 · 邀请制内测</span><h2>收到邀请了吗？</h2>
+    <ol><li>在 Windows 64 位电脑上下载并打开启动器。</li><li>在启动器内输入邀请码，下载并安装游戏。</li><li>把游戏内的 UID 发给好友，加好朋友就能邀请入房。</li></ol>
+    <p>请保管好你的邀请码。本页不收集邀请码。</p>
+   </div>
+   <div class="stub"><img src="./media/gull.webp" alt="带着邀请函的海鸥" width="142" height="142" loading="lazy">
+    <a class="cta" href="./OrangePier.exe" download="OrangePier.exe"><svg><use href="#windows"/></svg><span>下载启动器<small>Windows x64</small></span><svg class="download"><use href="#down"/></svg></a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><span>捣蛋公约 · 橘子港</span><span>Windows x64　/　v0.20.0</span><a href="#top">回到甲板 ↑</a></footer>
+<dialog id="cinema" aria-label="橘子港夏夜 实机预告">
+ <div class="cinemabar"><strong>橘子港夏夜　·　实机预告</strong><button type="button" aria-label="关闭预告" autofocus>×</button></div>
+ <video controls playsinline preload="none" poster="./media/reel.webp" src="./media/night.mp4" aria-label="捣蛋公约预告片"></video>
+</dialog>
+</body>
+</html>
